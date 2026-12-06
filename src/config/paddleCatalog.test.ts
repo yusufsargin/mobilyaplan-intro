@@ -6,10 +6,10 @@ test('catalog has the four supplied prices', () => {
   assert.deepEqual(
     PADDLE_CATALOG.map((price) => [price.plan, price.cycle, price.productId, price.priceId, price.amount, price.name]),
     [
-      ['standart', 'monthly', 'pro_01m92yc318hartbd9tg90zdfmb', 'pri_01m92yc3bfbdrnfeeagzdfp5mf', 600, 'Standart'],
-      ['standart', 'annual', 'pro_01m92yc318hartbd9tg90zdfmb', 'pri_01m92yc3y1zg5396686av7a0jt', 5000, 'Standart'],
-      ['premium', 'monthly', 'pro_01m92yc49f44ncj3bvwbx7vnsr', 'pri_01m92yc4kdg6cr5x98z8wc6sm3', 2000, 'CNC Post'],
-      ['premium', 'annual', 'pro_01m92yc49f44ncj3bvwbx7vnsr', 'pri_01m92yc4yg300982gkdpe1gs22', 20000, 'CNC Post'],
+      ['standart', 'monthly', 'pro_01m967sbbh8hzdv5jxq0j5a6dr', 'pri_01m967scc3a2kngfnms2fjw9mf', 600, 'Standart'],
+      ['standart', 'annual', 'pro_01m967sbbh8hzdv5jxq0j5a6dr', 'pri_01m967scwjve63x9zcpp52a1g6', 5000, 'Standart'],
+      ['premium', 'monthly', 'pro_01m967sbx0ns65fsxft6q9cf79', 'pri_01m967sdcf2bt1x953mw7y4wnn', 2000, 'CNC Post'],
+      ['premium', 'annual', 'pro_01m967sbx0ns65fsxft6q9cf79', 'pri_01m967se596tgmj9v2kd4rxp08', 20000, 'CNC Post'],
     ],
   );
   assert.equal(PADDLE_CATALOG.length, 4);
@@ -17,7 +17,7 @@ test('catalog has the four supplied prices', () => {
 
 test('findPrice returns the premium annual price', () => {
   const price = findPrice('premium', 'annual');
-  assert.equal(price.priceId, 'pri_01m92yc4yg300982gkdpe1gs22');
+  assert.equal(price.priceId, 'pri_01m967se596tgmj9v2kd4rxp08');
   assert.equal(price.amount, 20000);
 });
 
