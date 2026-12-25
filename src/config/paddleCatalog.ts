@@ -33,7 +33,7 @@ export const PADDLE_CATALOG: readonly CatalogPrice[] = [
     productId: 'pro_01m92yc49f44ncj3bvwbx7vnsr',
     priceId: 'pri_01m92yc4kdg6cr5x98z8wc6sm3',
     amount: 2000,
-    name: 'CNC Post',
+    name: 'Premium',
   },
   {
     plan: 'premium',
@@ -41,7 +41,7 @@ export const PADDLE_CATALOG: readonly CatalogPrice[] = [
     productId: 'pro_01m92yc49f44ncj3bvwbx7vnsr',
     priceId: 'pri_01m92yc4yg300982gkdpe1gs22',
     amount: 20000,
-    name: 'CNC Post',
+    name: 'Premium',
   },
 ];
 

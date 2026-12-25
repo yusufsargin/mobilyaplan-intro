@@ -259,6 +259,7 @@ export interface TranslationKeys {
     noCardNeeded: string;
     popularBadge: string;
     guarantee: string;
+    taxNote: string;
     customSetupTitle: string;
     customSetupDesc: string;
     plans: {
@@ -866,16 +867,17 @@ export const translations: { tr: TranslationKeys; en: TranslationKeys } = {
       noCardNeeded: '3 gün ücretsiz deneme • İstediğiniz zaman iptal',
       popularBadge: 'EN ÇOK TERCİH EDİLEN',
       guarantee: 'Tüm paketlerde kesintisiz teknik destek ve güncellemeler dahildir.',
+      taxNote: 'Tüm aboneliklere 3 günlük ücretsiz deneme dahildir. Uygulanabilir vergiler konumunuza göre Paddle ödeme adımında hesaplanır.',
       customSetupTitle: 'Özel CNC Entegrasyonu veya Kurumsal Çözüm mü Gerekiyor?',
       customSetupDesc: 'Çoklu kullanıcı lisansları, özel makine post processor ayarları ve atölye içi yerinde kurulum desteği için WhatsApp üzerinden anında görüşelim.',
       plans: {
         standard: {
-          name: 'Standart Sürüm',
+          name: 'Standart',
           subtitle: 'Butik marangozlar, iç mimarlar ve özel tasarım atölyeleri için',
           monthlyPrice: 600,
           annualPrice: 5000,
           currency: '₺',
-          cta: 'Standart Sürümü Başlat',
+          cta: 'Standart Planı Başlat',
           features: [
             '%100 Web Tabanlı (Kurulumsuz, Her Cihazda)',
             'Mutfak, Ray Dolap, Banyo ve Giysi Odası Modülleri',
@@ -887,14 +889,14 @@ export const translations: { tr: TranslationKeys; en: TranslationKeys } = {
           ],
         },
         cnc: {
-          name: 'CNC Post Sürümü',
+          name: 'Premium',
           subtitle: 'CNC router tezgahı olan ve seri üretim yapan atölyeler için',
           monthlyPrice: 2000,
           annualPrice: 20000,
           currency: '₺',
-          cta: 'CNC Sürümünü Başlat',
+          cta: 'Premium Planı Başlat',
           features: [
-            'Standart Sürümdeki TÜM Özellikler',
+            'Standart Plandaki TÜM Özellikler',
             'Tam CNC Tezgah Uyumluluğu (AES, Biesse, Homag, SCM, Turanlar vb.)',
             'Hazır G-Code (.NC, .TAP, .DXF, .CIX, .MPG) Post Çıktıları',
             '%20 Plaka Tasarrufu Sağlayan Akıllı Nesting Motoru',
@@ -987,7 +989,7 @@ export const translations: { tr: TranslationKeys; en: TranslationKeys } = {
         {
           category: 'fiyat',
           q: '3 günlük ücretsiz deneme nasıl çalışır?',
-          a: 'Tarayıcıdan hesabınızı oluşturup uygulamayı 3 gün ücretsiz deneyebilirsiniz. Paddle üzerinden Standart veya CNC Post aboneliği başlattığınızda da 3 günlük ücretsiz deneme süresi tanımlanır; deneme bitmeden iptal ederseniz ücret alınmaz.',
+          a: 'Tarayıcıdan hesabınızı oluşturup uygulamayı 3 gün ücretsiz deneyebilirsiniz. Paddle üzerinden Standart veya Premium aboneliği başlattığınızda da 3 günlük ücretsiz deneme süresi tanımlanır; deneme bitmeden iptal ederseniz ücret alınmaz.',
         },
         {
           category: 'fiyat',
@@ -1703,16 +1705,17 @@ export const translations: { tr: TranslationKeys; en: TranslationKeys } = {
       noCardNeeded: '3-day free trial • Cancel anytime',
       popularBadge: 'MOST POPULAR',
       guarantee: 'All plans include 24/7 dedicated support and continuous cloud updates.',
+      taxNote: 'Every subscription includes a 3-day free trial. Applicable taxes are calculated at Paddle checkout based on your location.',
       customSetupTitle: 'Need a Custom CNC Integration or Enterprise Setup?',
       customSetupDesc: 'Contact us via WhatsApp for multi-user volume licensing, proprietary machine post processors, and customized workshop onboarding.',
       plans: {
         standard: {
-          name: 'Standard Edition',
+          name: 'Standart',
           subtitle: 'For custom cabinetmakers, carpenters, and design ateliers',
           monthlyPrice: 600,
           annualPrice: 5000,
           currency: '₺',
-          cta: 'Start Standard Edition',
+          cta: 'Start Standart Plan',
           features: [
             '100% Web-Based (Zero Install, Runs on Any Device)',
             'Kitchen, Sliding Wardrobe, Vanity & Closet Modules',
@@ -1724,14 +1727,14 @@ export const translations: { tr: TranslationKeys; en: TranslationKeys } = {
           ],
         },
         cnc: {
-          name: 'CNC Post Processor Edition',
+          name: 'Premium',
           subtitle: 'For professional cabinet shops, CNC routers, and high-volume factories',
           monthlyPrice: 2000,
           annualPrice: 20000,
           currency: '₺',
-          cta: 'Try CNC Edition',
+          cta: 'Start Premium Plan',
           features: [
-            'EVERYTHING in Standard Edition',
+            'EVERYTHING in Standart Plan',
             'Full CNC Machine Compatibility (AES, Biesse, Homag, SCM, Felder, etc.)',
             'Ready G-Code (.NC, .TAP, .DXF, .CIX, .MPG) Post Processor Exports',
             'Smart Nesting Engine with 20% Raw Material Savings',
@@ -1824,7 +1827,7 @@ export const translations: { tr: TranslationKeys; en: TranslationKeys } = {
         {
           category: 'fiyat',
           q: 'How does the 3-day free trial work?',
-          a: 'You can try MobilyaPlan directly in your browser, and Standart or CNC Post subscriptions started via Paddle include a 3-day free trial—cancel anytime before the 3 days end to avoid being charged.',
+          a: 'You can try MobilyaPlan directly in your browser, and Standart or Premium subscriptions started via Paddle include a 3-day free trial—cancel anytime before the 3 days end to avoid being charged.',
         },
         {
           category: 'fiyat',
