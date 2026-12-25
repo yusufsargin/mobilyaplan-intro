@@ -176,12 +176,12 @@ export const CNC_BRANDS: CncBrand[] = [
 export const PRICING_PLANS: PricingPlan[] = [
   {
     id: 'standard',
-    name: 'Standart Sürüm',
+    name: 'Standart',
     subtitle: 'Atölyeler, marangozlar ve tasarım odaklı imalatçılar',
-    monthlyPrice: 500,
+    monthlyPrice: 600,
     annualPrice: 5000,
     popular: false,
-    ctaText: 'Standart Sürümü Başlat',
+    ctaText: 'Standart Planı Başlat',
     features: [
       'Web Tabanlı Kullanım (Kurulumsuz, Her Cihazda)',
       'Mutfak, Ray Dolap, Vestiyer & Banyo Modülleri',
@@ -194,15 +194,15 @@ export const PRICING_PLANS: PricingPlan[] = [
   },
   {
     id: 'cnc',
-    name: 'CNC Sürümü',
+    name: 'Premium',
     subtitle: 'CNC Tezgahı kullanan profesyonel mobilya üreticileri ve fabrikalar',
     monthlyPrice: 2000,
     annualPrice: 20000,
     popular: true,
     badge: 'EN ÇOK TERCİH EDİLEN',
-    ctaText: 'CNC Sürümünü Dene',
+    ctaText: 'Premium Planı Başlat',
     features: [
-      'Standart Sürümdeki HER ŞEY',
+      'Standart Plandaki HER ŞEY',
       'Tüm CNC Makine Markalarıyla Entegrasyon (AES, Biesse, Homag, SCM vb.)',
       'Kesim / Ebatlama G-Code Çıktıları (.NC / .TAP)',
       'Akıllı Nesting & %20 Malzeme Fire Tasarrufu',
@@ -242,7 +242,7 @@ export const FAQS = [
   {
     category: 'fiyat',
     q: '3 günlük ücretsiz deneme nasıl çalışır?',
-    a: 'Tarayıcıdan hesabınızı oluşturup uygulamayı 3 gün ücretsiz deneyebilirsiniz. Paddle üzerinden Standart veya CNC Sürümü aboneliği başlattığınızda da 3 günlük ücretsiz deneme süresi tanımlanır; deneme bitmeden iptal ederseniz ücret alınmaz.'
+    a: 'Tarayıcıdan hesabınızı oluşturup uygulamayı 3 gün ücretsiz deneyebilirsiniz. Paddle üzerinden Standart veya Premium aboneliği başlattığınızda da 3 günlük ücretsiz deneme süresi tanımlanır; deneme bitmeden iptal ederseniz ücret alınmaz.'
   },
   {
     category: 'fiyat',

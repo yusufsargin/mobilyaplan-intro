@@ -8,8 +8,8 @@ test('catalog has the four supplied prices', () => {
     [
       ['standart', 'monthly', 'pro_01m92yc318hartbd9tg90zdfmb', 'pri_01m92yc3bfbdrnfeeagzdfp5mf', 600, 'Standart'],
       ['standart', 'annual', 'pro_01m92yc318hartbd9tg90zdfmb', 'pri_01m92yc3y1zg5396686av7a0jt', 5000, 'Standart'],
-      ['premium', 'monthly', 'pro_01m92yc49f44ncj3bvwbx7vnsr', 'pri_01m92yc4kdg6cr5x98z8wc6sm3', 2000, 'CNC Post'],
-      ['premium', 'annual', 'pro_01m92yc49f44ncj3bvwbx7vnsr', 'pri_01m92yc4yg300982gkdpe1gs22', 20000, 'CNC Post'],
+      ['premium', 'monthly', 'pro_01m92yc49f44ncj3bvwbx7vnsr', 'pri_01m92yc4kdg6cr5x98z8wc6sm3', 2000, 'Premium'],
+      ['premium', 'annual', 'pro_01m92yc49f44ncj3bvwbx7vnsr', 'pri_01m92yc4yg300982gkdpe1gs22', 20000, 'Premium'],
     ],
   );
   assert.equal(PADDLE_CATALOG.length, 4);

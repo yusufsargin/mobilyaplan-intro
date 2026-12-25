@@ -27,6 +27,22 @@ function planAssurance(plan: 'standart' | 'premium', cycle: CycleKey, isTr: bool
   return isTr ? '3 Gün Ücretsiz Deneme • Aylık Sürüm' : '3-Day Free Trial • Monthly Edition';
 }
 
+function alternateBillingText(
+  monthlyPrice: number,
+  annualPrice: number,
+  currency: string,
+  cycle: CycleKey,
+  isTr: boolean,
+): string {
+  const numberLocale = isTr ? 'tr-TR' : 'en-US';
+  if (cycle === 'annual') {
+    const formatted = monthlyPrice.toLocaleString(numberLocale);
+    return isTr ? `Aylık ödemede ${formatted} ${currency} / ay` : `Or ${formatted} ${currency} / mo billed monthly`;
+  }
+  const formatted = annualPrice.toLocaleString(numberLocale);
+  return isTr ? `Yıllık ödemede ${formatted} ${currency} / yıl` : `Or ${formatted} ${currency} / yr billed annually`;
+}
+
 export const PricingSection: React.FC<PricingSectionProps> = () => {
   const { t, language, getWhatsAppUrl } = useLanguage();
   const isTr = language === 'tr';
@@ -128,6 +144,9 @@ export const PricingSection: React.FC<PricingSectionProps> = () => {
                     {period}
                   </span>
                 </div>
+                <p className="text-xs font-mono text-zinc-500">
+                  {alternateBillingText(standardPlan.monthlyPrice, standardPlan.annualPrice, standardPlan.currency, cycle, isTr)}
+                </p>
                 <p className="text-xs font-mono text-emerald-700 font-bold flex items-start gap-1.5">
                   <i className="fa-solid fa-circle-check text-xs mt-0.5 shrink-0"></i>
                   <span>{planAssurance('standart', cycle, isTr)}</span>
@@ -200,6 +219,9 @@ export const PricingSection: React.FC<PricingSectionProps> = () => {
                     {period}
                   </span>
                 </div>
+                <p className="text-xs font-mono text-zinc-400">
+                  {alternateBillingText(cncPlan.monthlyPrice, cncPlan.annualPrice, cncPlan.currency, cycle, isTr)}
+                </p>
                 <p className="text-xs font-mono text-amber-400 font-bold flex items-start gap-1.5">
                   <i className="fa-solid fa-bolt text-xs mt-0.5 shrink-0"></i>
                   <span>{planAssurance('premium', cycle, isTr)}</span>
@@ -238,6 +260,10 @@ export const PricingSection: React.FC<PricingSectionProps> = () => {
           </div>
 
         </div>
+
+        <p className="mt-8 text-center text-xs text-zinc-500 font-mono max-w-3xl mx-auto">
+          {t.pricing.taxNote}
+        </p>
 
         {/* Enterprise & WhatsApp Custom Quote Box */}
         <div className="mt-12 max-w-5xl mx-auto rounded-3xl bg-white border border-zinc-200 p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-sm">
